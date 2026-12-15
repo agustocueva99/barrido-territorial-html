@@ -1,0 +1,3 @@
+OK: 9 combinaciones de filtros, 81 comparaciones de tablas entre R Shiny y JavaScript.
+Incluye todos/C13, provincias multiples, codigo no disponible, intervalos parciales y un solo dia.
+Los calculos comparados coinciden con tolerancia numerica de 1e-10.

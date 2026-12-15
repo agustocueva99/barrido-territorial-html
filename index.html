@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Barrido Territorial | URS</title><link rel="stylesheet" href="estilos.css"></head>
+<body><header><div class="marca"></div><div><h1>Barrido Territorial 2026 - 2027</h1><p>Seguimiento de cobertura y avance de operativos</p></div><strong>Unidad del<br>Registro Social</strong></header>
+<main><section id="indicadores" class="kpis" aria-label="Indicadores principales"></section>
+<div class="dashboard"><aside class="panel filtros"><h2>Filtros</h2><label for="territorio">Territorio</label><select id="territorio"><option>C13</option><option>Todos</option></select>
+<label for="provincia">Provincia</label><select id="provincia" multiple size="7" aria-describedby="ayuda-provincia"></select><small id="ayuda-provincia">Sin selección: todas. Ctrl o ⌘ para elegir varias.</small>
+<label for="desde">Fecha inicial</label><input id="desde" type="date"><input id="rango-desde" type="range" aria-label="Mover fecha inicial">
+<label for="hasta">Fecha final</label><input id="hasta" type="date"><input id="rango-hasta" type="range" aria-label="Mover fecha final">
+<button id="limpiar">Limpiar filtros</button><button id="actualizar">Actualizar datos</button><button id="descargar" class="excel">Descargar Excel</button><p id="corte" class="nota"></p><p id="estado" role="status" class="nota"></p><p class="nota">Información institucional · distribución restringida</p></aside>
+<div class="contenido"><div class="fila"><section class="panel"><h2>Cobertura territorial</h2><p class="nota">Selecciona una provincia para ver su cobertura.</p><div id="mapa"></div><div id="detalle-mapa" aria-live="polite"></div></section>
+<section class="panel"><h2>Cumplimiento de la meta del barrido territorial</h2><div class="avance"><div id="medidor"></div><div id="meta"></div></div><div id="barra-meta"></div><h3>Evolución acumulada del levantamiento</h3><div id="evolucion"></div></section></div>
+<div class="fila"><section class="panel"><h2>Hogares por modalidad del operativo</h2><div id="resumen-modos" class="resumen"></div><div id="barra-modos"></div><h3>Distribución por decil y modalidad</h3><div id="grafico-modos"></div></section>
+<section class="panel"><h2>Hogares nuevos y actualizados</h2><div id="resumen-categorias" class="resumen"></div><div id="barra-categorias"></div><small id="sin-clasificar"></small><h3>Distribución de hogares por decil</h3><div id="grafico-categorias"></div><button id="ver-matriz" class="secundario">Ver cruce de modalidad y categoría</button></section></div>
+<section class="panel"><h2>Cobertura por provincia</h2><div id="tabla-provincias" class="tabla-scroll"></div></section></div></div></main>
+<dialog id="matriz"><h2>Hogares por modalidad y categoría del RS</h2><div id="tabla-matriz" class="tabla-scroll"></div><p>La modalidad corresponde al sector. La categoría corresponde al criterio de registro previo del hogar.</p><button id="cerrar-matriz">Cerrar</button></dialog>
+<noscript>Activa JavaScript para consultar los filtros y gráficos del tablero.</noscript>
+<script src="datos.js"></script><script src="mapa.js"></script><script src="calculos.js"></script><script src="excel.js"></script><script src="interfaz.js"></script></body></html>
